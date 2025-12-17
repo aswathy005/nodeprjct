@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>softroniics</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+    <nav class="navbar sticky-top bg-body-tertiary">
+        <div class="container-fluid">
+            <span class="flip">💻SOFTRONICCS
+            </span>
+            <input type="text" placeholder="🔍 Search employee"
+                style="width: 300px; height: 45px; border-radius: 10px; border: 0;background-color: rgb(242, 252, 252); box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px; text-align: center;">
+
+
+            <button>Add Employee</button>
+        </div>
+    </nav>
+
+    <div class="add-employee-form">
+
+        <form action="/submit" method="post">
+            <input type="text" name="Name" id="Name" placeholder="employee Name">
+            <input type="text" name="desig" id="desig" placeholder="Designation">
+            <input type="text" name="Salary" id="Salary" placeholder="Salary">
+            <input type="text" name="exp" id="exp" placeholder="Experience">
+
+       
+        <br><br><br><br><br>
+
+        <button class="submit">submit</button>
+         </form>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

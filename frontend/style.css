@@ -1,0 +1,59 @@
+nav {
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+   
+}
+nav h1 {
+    color: #333;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 10px 20px;
+}
+.flip {
+    color:black;
+    font-weight: bold;
+    font-size: 22px;
+    font-family: cursive;
+
+}
+/* .container-fluid{
+    background-color: blue;
+} */
+
+
+table{
+    margin-top: 20px;
+    border: 1px;
+    width: 100%;
+    text-align: center;
+  
+    
+}
+.employe-details{
+    margin-top: 50px;
+    margin-left: 50px;
+     box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+caption{
+    color: black;
+    
+}
+.add-employee-form{
+    margin-top: 50px;
+    margin-left: 50px;
+   
+}
+.submit-btn{
+    margin-top: 100px;
+    width: 100px;
+    height: 40px;
+    border-radius: 10px;
+    border: none;
+    background-color: rgb(0, 123, 255);
+    color: white;
+    font-weight: bold;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+
+.container-fluid a{
+    text-decoration: none;
+    color: black;
+}
